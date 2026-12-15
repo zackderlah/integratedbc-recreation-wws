@@ -1,0 +1,6 @@
+---
+import cms from '../cms/content.json';
+import Layout from '../components/Layout.astro';
+const page = cms.pageContent['/contact'];
+---
+<Layout page={page}><section class="page-title"><h1>{page.title}</h1></section><section class="contact-section"><div class="container contact-columns"><form action="#" class="enquiry-form" onsubmit="return false">{page.fields.map((field,index) => <label class:list={['field',index < 2 && 'half-field']}>{field.label}{field.type === 'textarea' ? <textarea required={field.required} placeholder={field.placeholder}></textarea> : <input type={field.type} required={field.required} placeholder={field.placeholder}/>}</label>)}<button type="button">{page.sendLabel}</button></form><div class="contact-right"><div class="contact-details">{page.details.map((item) => <div class="detail"><img src={item.icon.src} alt={item.icon.alt} width="41" height="44"/><a href={item.href}>{item.text}</a></div>)}</div><a class="map-poster" href={page.map.href}><img src={page.map.src} alt={page.map.alt} height="354"/></a></div></div></section></Layout>

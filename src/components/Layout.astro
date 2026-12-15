@@ -1,0 +1,14 @@
+---
+import '../styles/site.css';
+const { page } = Astro.props;
+---
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{page.seo.title}</title><meta name="description" content={page.seo.description}/><link rel="canonical" href={page.seo.canonical}/></head><body>
+<header><section class="site-header"><div class="container header-row"><a href="/" aria-label="Home"><img class="logo" src={page.shared.logo.src} alt={page.shared.logo.alt} width="87" height="90"/></a><nav aria-label="Main navigation">{page.shared.nav.map((item) => item.label === 'About' ? <details class="about-menu"><summary>{item.label}</summary><div class="about-links"><a href={item.href}>{item.label}</a>{page.shared.aboutNav.map((sub) => <a href={sub.href}>{sub.label}</a>)}</div></details> : <a href={item.href}>{item.label}</a>)}</nav><a class="phone-button" href={page.shared.phoneHref}>{page.shared.phone}</a></div></section></header>
+<main><slot/></main>
+<footer><section class="site-footer"><div class="container"><img class="footer-logo" src={page.shared.footerLogo.src} alt={page.shared.footerLogo.alt} width="78" height="80"/><div class="footer-contact"><a href={page.shared.emailHref}>{page.shared.email}</a><a href={page.shared.phoneHref}>{page.shared.phone}</a>{page.shared.mailing.map((line) => <p>{line}</p>)}</div><p class="credits">{page.shared.credits.prefix} <a href={page.shared.credits.agencyHref}>{page.shared.credits.agency}</a> {page.shared.credits.platformPrefix} <a href={page.shared.credits.platformHref}>{page.shared.credits.platform}</a></p></div></section></footer>
+<script>
+// Compatible legacy WebWave query anchors; no network or form submission.
+const id = new URLSearchParams(location.search).get('anchorElement');
+if (id && /^wSection_\d+$/.test(id)) document.getElementById(id)?.scrollIntoView();
+</script>
+</body></html>

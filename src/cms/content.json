@@ -1,0 +1,500 @@
+{
+  "pageContent": {
+    "/": {
+      "title": "Integrated Building Certification",
+      "tagline": "Professional certifiers working with you to achieve your goals and exceed expectations.",
+      "hero": {
+        "src": "/assets/3fbb887ca3bd.webp",
+        "alt": "Integrated Building Certification services in Toowoomba"
+      },
+      "contactLabel": "Contact",
+      "contactHref": "/contact",
+      "introTitle": "Integrated expertise that delivers results focused thinking",
+      "introParagraphs": [
+        "Integrated Building Certification is the top choice for anyone looking to navigate Queensland’s building regulatory landscape. Whether you are embarking on a new build, extension, or renovation project, our team of experts has the knowledge and experience to seamlessly guide you through the entire legislative process.",
+        "From obtaining initial approvals to ensuring project completion, we are here to support you every step of the way. Trust Integrated Building Certification to make your building dreams a reality."
+      ],
+      "plans": {
+        "src": "/assets/e06735b66e03.webp",
+        "alt": "Building Plans"
+      },
+      "mark": {
+        "src": "/assets/d3038635d2d9.webp",
+        "alt": "Integrated Building certification logo 2"
+      },
+      "benefits": [
+        {
+          "text": "Approvals & Certifications",
+          "icon": {
+            "src": "/assets/9634f9aae274.svg",
+            "alt": "Icon Tick 1"
+          }
+        },
+        {
+          "text": "On-site Inspections",
+          "icon": {
+            "src": "/assets/9634f9aae274.svg",
+            "alt": "Icon tick 2"
+          }
+        },
+        {
+          "text": "Pre-design Consultations",
+          "icon": {
+            "src": "/assets/9634f9aae274.svg",
+            "alt": "Icon tick 3"
+          }
+        }
+      ],
+      "partnersTitle": "Trusted Project Partners",
+      "partnersParagraphs": [
+        "At our company, we believe in providing comprehensive support for your projects. Our assistance goes beyond our own services.",
+        "We have established partnerships with a diverse range of consultants who can contribute to the success of your project.",
+        "Whether you require expertise in Town Planning, Fire Engineering, Design, Architecture, Engineering, or any other specialised field, we have the right professionals to recommend to you."
+      ],
+      "partnersImage": {
+        "src": "/assets/c42b2730115c.webp",
+        "alt": "Integrated Building certification project partners"
+      },
+      "seo": {
+        "title": "Integrated Building Certification Services in Toowoomba",
+        "description": "Unlock the potential of your property with our comprehensive building certification services in Toowoomba. From compliance assessments to permits, our expert team ensures your project meets all necessary standards. Trust us for thorough inspections, timely approvals, and peace of mind for your construction journey. Contact us today to elevate your building experience in Toowoomba.",
+        "canonical": "https://www.integratedbc.com.au/"
+      },
+      "shared": {
+        "logo": {
+          "src": "/assets/1884bfc09ca7.webp",
+          "alt": "Integrated Building certification logo"
+        },
+        "footerLogo": {
+          "src": "/assets/4351724acbe7.webp",
+          "alt": "Integrated Building Certification Logo in Footer"
+        },
+        "phone": "07 3177 8640",
+        "phoneHref": "tel:07 3177 8640",
+        "email": "admin@integratedbc.com.au",
+        "emailHref": "mailto:admin@integratedbc.com.au",
+        "mailing": [
+          "PO Box 1117 Toowoomba",
+          "QLD 4350"
+        ],
+        "nav": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "About",
+            "href": "/about-us?anchorElement=wSection_12&scrollMargin=100"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ],
+        "aboutNav": [
+          {
+            "label": "Company Profile",
+            "href": "/about-us?anchorElement=wSection_9&scrollMargin=100"
+          },
+          {
+            "label": "Our Promise",
+            "href": "/about-us?anchorElement=wSection_8&scrollMargin=100"
+          },
+          {
+            "label": "About Grant Forde",
+            "href": "/about-us?anchorElement=wSection_7&scrollMargin=100"
+          }
+        ],
+        "menuLabel": "Menu",
+        "credits": {
+          "prefix": "Designed by",
+          "agency": "Working Websites",
+          "agencyHref": "https://www.workingwebsites.net.au/",
+          "platformPrefix": "Powered By",
+          "platform": "WebWave",
+          "platformHref": "https://webwave.me/"
+        }
+      }
+    },
+    "/services": {
+      "title": "Services",
+      "cards": [
+        {
+          "title": "We Approve",
+          "intro": "We assess and approve plans relating to all buildings, helping you understand the commercial reality of your project and the costs involved.",
+          "items": [
+            "Building Approvals & Certifications for all types of Building Classifications",
+            "Alternate Solutions",
+            "Regulatory Advice and Consulting",
+            "Compliance Assessment Reports"
+          ],
+          "image": {
+            "src": "/assets/2e67f01500ff.webp",
+            "alt": "Building Approvals"
+          },
+          "icon": {
+            "src": "/assets/26770a270420.svg",
+            "alt": "We Approve"
+          }
+        },
+        {
+          "title": "We Inspect",
+          "intro": "We carry out on-site inspections at specified intervals during the building process to ensure buildings are structurally sound, fit for purpose and able to be occupied.",
+          "items": [
+            "Mandatory Building Inspections",
+            "Certificates of Final Inspection",
+            "Building Code of Australia Audits"
+          ],
+          "image": {
+            "src": "/assets/f8b260048c66.webp",
+            "alt": "Building Inspections"
+          },
+          "icon": {
+            "src": "/assets/7ed7b50e814c.svg",
+            "alt": "We Inspect"
+          }
+        },
+        {
+          "title": "We Consult",
+          "intro": "We guide our clients through the red tape, providing preliminary and predesign consultation services backed by our many years of experience in interpreting building legislation.",
+          "items": [
+            "Building Code Advice and Consultancy",
+            "Advice and Compliance Assessments",
+            "Negotiations with Local Authorities and Government Agencies",
+            "Approval Co-ordination (i.e. Local Authority Approvals, Referral Agencies, etc.)",
+            "Representation for appeals to the Building and Development Dispute Resolution Committees"
+          ],
+          "image": {
+            "src": "/assets/1789a0a65328.webp",
+            "alt": "Planning Consultations"
+          },
+          "icon": {
+            "src": "/assets/52d158afd805.svg",
+            "alt": "We Consult"
+          }
+        }
+      ],
+      "seo": {
+        "title": "Integrated BC » services",
+        "description": null,
+        "canonical": "https://www.integratedbc.com.au/services"
+      },
+      "shared": {
+        "logo": {
+          "src": "/assets/1884bfc09ca7.webp",
+          "alt": "Integrated Building certification logo"
+        },
+        "footerLogo": {
+          "src": "/assets/4351724acbe7.webp",
+          "alt": "Integrated Building Certification Logo in Footer"
+        },
+        "phone": "07 3177 8640",
+        "phoneHref": "tel:07 3177 8640",
+        "email": "admin@integratedbc.com.au",
+        "emailHref": "mailto:admin@integratedbc.com.au",
+        "mailing": [
+          "PO Box 1117 Toowoomba",
+          "QLD 4350"
+        ],
+        "nav": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "About",
+            "href": "/about-us?anchorElement=wSection_12&scrollMargin=100"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ],
+        "aboutNav": [
+          {
+            "label": "Company Profile",
+            "href": "/about-us?anchorElement=wSection_9&scrollMargin=100"
+          },
+          {
+            "label": "Our Promise",
+            "href": "/about-us?anchorElement=wSection_8&scrollMargin=100"
+          },
+          {
+            "label": "About Grant Forde",
+            "href": "/about-us?anchorElement=wSection_7&scrollMargin=100"
+          }
+        ],
+        "menuLabel": "Menu",
+        "credits": {
+          "prefix": "Designed by",
+          "agency": "Working Websites",
+          "agencyHref": "https://www.workingwebsites.net.au/",
+          "platformPrefix": "Powered By",
+          "platform": "WebWave",
+          "platformHref": "https://webwave.me/"
+        }
+      }
+    },
+    "/about-us": {
+      "title": "About us",
+      "profileTitle": "Company Profile",
+      "profileParagraphs": [
+        "Integrated Building Certification have quickly established an enviable reputation for delivering prompt and hassle free building certification services.",
+        "Based in Toowoomba, Queensland but servicing state wide, our values and core beliefs are centred upon successful outcomes for clients, who range from the home owner and builder through to project managers, designers and engineers in both the public and private sectors.",
+        "With our fifteen years of experience backed by a diverse range of successfully completed projects, Integrated Building Certification can provide consultancy for any scale of development."
+      ],
+      "profileImage": {
+        "src": "/assets/87c9e288ad56.webp",
+        "alt": "Company Profile"
+      },
+      "profileIcon": {
+        "src": "/assets/d0e7d67d5695.svg",
+        "alt": "Company Profile Icon"
+      },
+      "promiseTitle": "Our Promise to You",
+      "promiseImage": {
+        "src": "/assets/2425c313ae00.webp",
+        "alt": "Our Promise to You"
+      },
+      "promiseIcon": {
+        "src": "/assets/ede6c89424f2.svg",
+        "alt": "Our Promise to You Icon"
+      },
+      "promises": [
+        {
+          "title": "Your Project, Made Simple",
+          "paragraph": "We take the complexity and confusion out of building legislation by providing you with simple and straightforward advice. We keep abreast of ever-changing local, state and national building legislation, allowing you the time to focus on managing your project efficiently. It’s your project, made simple."
+        },
+        {
+          "title": "One-on-One Approach",
+          "paragraph": "We provide the same level of expertise and capabilities of a large organisation, but with the personalised and one-on-one approach of a small business. By ensuring you are consulting with experienced certifiers throughout the entire project you can be assured all stages of the project will run smoothly."
+        }
+      ],
+      "aheadTitle": "Always 2 Steps Ahead",
+      "aheadParagraph": "We understand that every project has uncompromising deadlines and even a small delay can make a significant impact. We not only provide a fast and efficient service, but we continuously pre-empt and resolve potential complications before they even arise, saving you costly redesigns or setbacks.",
+      "aheadIcon": {
+        "src": "/assets/6f9ddc41f894.svg",
+        "alt": "Always 2 steps Ahead"
+      },
+      "grantTitle": "About Grant Forde",
+      "grantIcon": {
+        "src": "/assets/af5070388fad.svg",
+        "alt": "About Grant Forde"
+      },
+      "grantParagraphs": [
+        "Grant Forde is the managing director and the senior building certifier at Integrated Building Certification. While commencing a carpentry apprenticeship upon leaving school, Grant also studied for a degree in Building Surveying and Certification at the Central Queensland University. Grant has accumulated over fifteen years’ experience in the industry, including working for the Toowoomba Regional Council within the Building Certification Unit. More recently Grant worked with QPDB Pty Ltd for over ten years where he advanced to a Senior Building Certifier.",
+        "Grant’s hands on experience as a carpenter enables him to provide practical advice on building projects, while his experience working for the Toowoomba Regional Council gives him detailed insight into the inner workings of the Local Government. It’s this invaluable experience coupled with his people driven and proactive approach which has seen Grant engage with key stakeholders to deliver successful outcomes within tight project deadlines.",
+        "Grant is proud to have many clients return for new projects and is always striving to build new relationships."
+      ],
+      "qualificationsTitle": "Qualifications",
+      "qualifications": [
+        "Degree of Building Surveying",
+        "Member of Master Builders",
+        "Licensed with the Queensland Building and Construction Commission - Level 1 Building Certifier"
+      ],
+      "seo": {
+        "title": "Integrated BC » About us",
+        "description": null,
+        "canonical": "https://www.integratedbc.com.au/about-us"
+      },
+      "shared": {
+        "logo": {
+          "src": "/assets/1884bfc09ca7.webp",
+          "alt": "Integrated Building certification logo"
+        },
+        "footerLogo": {
+          "src": "/assets/4351724acbe7.webp",
+          "alt": "Integrated Building Certification Logo in Footer"
+        },
+        "phone": "07 3177 8640",
+        "phoneHref": "tel:07 3177 8640",
+        "email": "admin@integratedbc.com.au",
+        "emailHref": "mailto:admin@integratedbc.com.au",
+        "mailing": [
+          "PO Box 1117 Toowoomba",
+          "QLD 4350"
+        ],
+        "nav": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "About",
+            "href": "/about-us?anchorElement=wSection_12&scrollMargin=100"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ],
+        "aboutNav": [
+          {
+            "label": "Company Profile",
+            "href": "/about-us?anchorElement=wSection_9&scrollMargin=100"
+          },
+          {
+            "label": "Our Promise",
+            "href": "/about-us?anchorElement=wSection_8&scrollMargin=100"
+          },
+          {
+            "label": "About Grant Forde",
+            "href": "/about-us?anchorElement=wSection_7&scrollMargin=100"
+          }
+        ],
+        "menuLabel": "Menu",
+        "credits": {
+          "prefix": "Designed by",
+          "agency": "Working Websites",
+          "agencyHref": "https://www.workingwebsites.net.au/",
+          "platformPrefix": "Powered By",
+          "platform": "WebWave",
+          "platformHref": "https://webwave.me/"
+        }
+      }
+    },
+    "/contact": {
+      "title": "Contact Us",
+      "fields": [
+        {
+          "label": "First name",
+          "type": "text",
+          "placeholder": "",
+          "required": true
+        },
+        {
+          "label": "Last Name",
+          "type": "text",
+          "placeholder": "",
+          "required": true
+        },
+        {
+          "label": "Email",
+          "type": "email",
+          "placeholder": "",
+          "required": true
+        },
+        {
+          "label": "Contact Phone",
+          "type": "tel",
+          "placeholder": "",
+          "required": true
+        },
+        {
+          "label": "Enquiry",
+          "type": "textarea",
+          "placeholder": "Enter your message here",
+          "required": true
+        }
+      ],
+      "sendLabel": "Send",
+      "details": [
+        {
+          "text": "07 3177 8640",
+          "href": "tel:07 3177 8640",
+          "icon": {
+            "src": "/assets/653d4510c77e.svg",
+            "alt": "Call 07 3177 8640"
+          }
+        },
+        {
+          "text": "admin@integratedbc.com.au",
+          "href": "mailto:admin@integratedbc.com.au",
+          "icon": {
+            "src": "/assets/70ad0f06d22f.svg",
+            "alt": "Email admin@integratedbc.com.au"
+          }
+        },
+        {
+          "text": "37 Godsall Street Toowoomba QLD, 4350",
+          "href": "https://maps.google.com/?q=37+Godsall+Street+Toowoomba",
+          "icon": {
+            "src": "/assets/ff65d1ba0b4a.svg",
+            "alt": "37 Godsall Street Toowoomba 4350"
+          }
+        }
+      ],
+      "map": {
+        "src": "/assets/contact-map-poster.png",
+        "alt": "Map showing 37 Godsall Street, Toowoomba",
+        "href": "https://maps.google.com/?q=37+Godsall+Street+Toowoomba"
+      },
+      "seo": {
+        "title": "Integrated BC » Contact",
+        "description": null,
+        "canonical": "https://www.integratedbc.com.au/contact"
+      },
+      "shared": {
+        "logo": {
+          "src": "/assets/1884bfc09ca7.webp",
+          "alt": "Integrated Building certification logo"
+        },
+        "footerLogo": {
+          "src": "/assets/4351724acbe7.webp",
+          "alt": "Integrated Building Certification Logo in Footer"
+        },
+        "phone": "07 3177 8640",
+        "phoneHref": "tel:07 3177 8640",
+        "email": "admin@integratedbc.com.au",
+        "emailHref": "mailto:admin@integratedbc.com.au",
+        "mailing": [
+          "PO Box 1117 Toowoomba",
+          "QLD 4350"
+        ],
+        "nav": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "About",
+            "href": "/about-us?anchorElement=wSection_12&scrollMargin=100"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ],
+        "aboutNav": [
+          {
+            "label": "Company Profile",
+            "href": "/about-us?anchorElement=wSection_9&scrollMargin=100"
+          },
+          {
+            "label": "Our Promise",
+            "href": "/about-us?anchorElement=wSection_8&scrollMargin=100"
+          },
+          {
+            "label": "About Grant Forde",
+            "href": "/about-us?anchorElement=wSection_7&scrollMargin=100"
+          }
+        ],
+        "menuLabel": "Menu",
+        "credits": {
+          "prefix": "Designed by",
+          "agency": "Working Websites",
+          "agencyHref": "https://www.workingwebsites.net.au/",
+          "platformPrefix": "Powered By",
+          "platform": "WebWave",
+          "platformHref": "https://webwave.me/"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+---
+import cms from '../cms/content.json';
+import Layout from '../components/Layout.astro';
+const page = cms.pageContent['/about-us'];
+---
+<Layout page={page}><section class="page-title" id="wSection_12"><h1>{page.title}</h1></section>
+<section class="about-section" id="wSection_9"><div class="container split"><img class="profile-image" src={page.profileImage.src} alt={page.profileImage.alt} height="450"/><div><h2 class="icon-title"><img src={page.profileIcon.src} alt={page.profileIcon.alt} width="50" height="50"/>{page.profileTitle}</h2>{page.profileParagraphs.map((text) => <p>{text}</p>)}</div></div></section>
+<section class="about-section" id="wSection_8"><div class="container split"><img class="promise-image" src={page.promiseImage.src} alt={page.promiseImage.alt} height="531"/><div><h2 class="icon-title"><img src={page.promiseIcon.src} alt={page.promiseIcon.alt} width="50" height="50"/>{page.promiseTitle}</h2>{page.promises.map((item) => <div><h3>{item.title}</h3><p>{item.paragraph}</p></div>)}</div></div></section>
+<section class="ahead-section"><div class="container split"><img class="footsteps" src={page.aheadIcon.src} alt={page.aheadIcon.alt} width="205" height="205"/><div><h2>{page.aheadTitle}</h2><p>{page.aheadParagraph}</p></div></div></section>
+<section class="about-section grant-section" id="wSection_7"><div class="container"><h2 class="icon-title"><img src={page.grantIcon.src} alt={page.grantIcon.alt} width="50" height="50"/>{page.grantTitle}</h2>{page.grantParagraphs.map((text) => <p>{text}</p>)}<h3>{page.qualificationsTitle}</h3><ul>{page.qualifications.map((text) => <li>{text}</li>)}</ul></div></section></Layout>

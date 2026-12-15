@@ -1,0 +1,10 @@
+---
+import cms from '../cms/content.json';
+import Layout from '../components/Layout.astro';
+const page = cms.pageContent['/'];
+---
+<Layout page={page}>
+<section class="home-hero"><div class="container hero-row"><div class="hero-copy"><h1>{page.title}</h1><p>{page.tagline}</p><a class="contact-button" href={page.contactHref}>{page.contactLabel}</a></div><img class="hero-image" src={page.hero.src} alt={page.hero.alt} height="479"/></div></section>
+<section class="home-intro"><div class="container split"><img class="plans-image" src={page.plans.src} alt={page.plans.alt} height="530"/><div><h2>{page.introTitle}</h2>{page.introParagraphs.map((text) => <p>{text}</p>)}<ul class="benefits">{page.benefits.map((item) => <li><img src={item.icon.src} alt={item.icon.alt} width="48" height="48"/><strong>{item.text}</strong></li>)}</ul><img class="brand-mark" src={page.mark.src} alt={page.mark.alt} width="116" height="114"/></div></div></section>
+<section class="partners"><div class="container partner-row"><div class="partner-copy"><h2>{page.partnersTitle}</h2>{page.partnersParagraphs.map((text) => <p>{text}</p>)}</div><img src={page.partnersImage.src} alt={page.partnersImage.alt} height="522"/></div></section>
+</Layout>

@@ -1,0 +1,6 @@
+---
+import cms from '../cms/content.json';
+import Layout from '../components/Layout.astro';
+const page = cms.pageContent['/services'];
+---
+<Layout page={page}><section class="page-title"><h1>{page.title}</h1></section><section class="services-section"><div class="container service-cards">{page.cards.map((card) => <article class="service-card"><img class="service-photo" src={card.image.src} alt={card.image.alt} height="250"/><div class="service-copy"><img class="service-icon" src={card.icon.src} alt={card.icon.alt} width="92" height="74"/><h2>{card.title}</h2><p>{card.intro}</p><ul>{card.items.map((text) => <li>{text}</li>)}</ul></div></article>)}</div></section></Layout>
