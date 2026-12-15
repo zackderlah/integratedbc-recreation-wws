@@ -20,6 +20,10 @@ Original content coverage, local routes/assets, horizontal overflow and broken i
 - Further full-page height failures: home 640 (+11.4%) and 768 (+19.5%); services 390 (+10.7%) and 640 (+12.1%); About 640 (+11.5%); Contact 390 (-15.4%).
 - Full-page height at 1440: home 2773 -> 2879; services 1515 -> 1663; About 3174 -> 3283; Contact 1378 -> 1372. Pixel difference only measures the common area and does not establish acceptance.
 
+## Offline native renderer findings (not an actual draft)
+
+The real converter generated 20 static smoke captures at 1280/768/390 and source widths 1440/1024. Loader checks found no broken images, raw expressions or horizontal overflow. Visual inspection of native home/mobile still shows system-font substitution, rounded button changes, missing tick icons beside benefit labels, and large spacing/order differences. These are unresolved failures; loader success does not establish asset completeness or visual fidelity. Native interactions and actual deployed import remain unverified.
+
 ## Assets and integrations
 
 27 original images, inline SVG icons, fonts and one map poster are local under `public/assets/`. `PUBLIC_ASSET_PROVENANCE.json` records the public origin or original page and SHA-256 for every included asset. Montserrat 400 and Ubuntu 400/500/700 use plain family names and repository font files; WWS registration/font rendering remains to verify.
